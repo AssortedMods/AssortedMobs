@@ -46,11 +46,11 @@ final class SpawnTests {
     /** Every habit the datagen writes, by name, with the entity each sets down. */
     private static final Map<String, EntityType<?>> HABITS = Map.of(
             "seal", SeaCreaturesEntities.SEAL.get(), "walrus", SeaCreaturesEntities.WALRUS.get(), "walrus_ashore", SeaCreaturesEntities.WALRUS.get(),
-            "sea_otter", SeaCreaturesEntities.SEA_OTTER.get(), "narwhal", SeaCreaturesEntities.NARWHAL.get());
+            "sea_otter", SeaCreaturesEntities.SEA_OTTER.get(), "narwhal", SeaCreaturesEntities.NARWHAL.get(), "manatee", SeaCreaturesEntities.MANATEE.get());
 
     /** A living type with no attributes cannot even be constructed. */
     private static void creaturesSpawnWithTheirAttributes(GameTestHelper helper) {
-        for (EntityType<? extends Mob> type : List.of(SeaCreaturesEntities.SEAL.get(), SeaCreaturesEntities.WALRUS.get(), SeaCreaturesEntities.NARWHAL.get(), SeaCreaturesEntities.SEA_OTTER.get())) {
+        for (EntityType<? extends Mob> type : List.of(SeaCreaturesEntities.SEAL.get(), SeaCreaturesEntities.WALRUS.get(), SeaCreaturesEntities.NARWHAL.get(), SeaCreaturesEntities.SEA_OTTER.get(), SeaCreaturesEntities.MANATEE.get())) {
             Mob mob = helper.spawn(type, CENTRE, EntitySpawnReason.SPAWN_ITEM_USE);
             helper.assertTrue(mob.isAlive() && mob.getHealth() > 0, type.getDescriptionId() + " did not spawn alive");
             mob.discard();
@@ -81,7 +81,7 @@ final class SpawnTests {
         });
         helper.assertValueEqual(SpawnHabits.get(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "sea_otter")).site().type(), SpawnSites.WATER, "sea otter site");
         helper.assertTrue(SpawnHabits.get(Identifier.fromNamespaceAndPath(Constants.MOD_ID, "seal")).cap().get().counted().isPresent(), "the seal cap counts only seals");
-        for (EntityType<?> type : List.of(SeaCreaturesEntities.SEAL.get(), SeaCreaturesEntities.WALRUS.get(), SeaCreaturesEntities.NARWHAL.get(), SeaCreaturesEntities.SEA_OTTER.get())) {
+        for (EntityType<?> type : HABITS.values()) {
             helper.assertValueEqual(type.getCategory(), MobCategory.MISC, type.getDescriptionId() + " category");
         }
         helper.succeed();
@@ -93,7 +93,7 @@ final class SpawnTests {
         for (EntityType<?> type : List.of(SeaCreaturesEntities.SEAL.get(), SeaCreaturesEntities.WALRUS.get())) {
             helper.assertTrue(SpawnPlacements.getPlacementType(type) == ArcticSpawnPlacement.INSTANCE, type.getDescriptionId() + " does not use the arctic spawn placement");
         }
-        for (EntityType<?> type : List.of(SeaCreaturesEntities.NARWHAL.get(), SeaCreaturesEntities.SEA_OTTER.get())) {
+        for (EntityType<?> type : List.of(SeaCreaturesEntities.NARWHAL.get(), SeaCreaturesEntities.SEA_OTTER.get(), SeaCreaturesEntities.MANATEE.get())) {
             helper.assertTrue(SpawnPlacements.getPlacementType(type) == SpawnPlacementTypes.IN_WATER, type.getDescriptionId() + " is not placed in water, so it would spawn on the beach");
         }
         helper.succeed();

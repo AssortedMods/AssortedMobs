@@ -11,6 +11,7 @@ import com.grim3212.assorted.seacreatures.client.data.SeaCreaturesLanguageProvid
 import com.grim3212.assorted.seacreatures.client.data.SeaCreaturesManualProvider;
 import com.grim3212.assorted.seacreatures.data.SeaCreaturesBiomeTagProvider;
 import com.grim3212.assorted.seacreatures.data.SeaCreaturesBlockTagProvider;
+import com.grim3212.assorted.seacreatures.data.SeaCreaturesBrushLoot;
 import com.grim3212.assorted.seacreatures.data.SeaCreaturesEntityLoot;
 import com.grim3212.assorted.seacreatures.data.SeaCreaturesEntityTagProvider;
 import com.grim3212.assorted.seacreatures.data.SeaCreaturesItemTagProvider;
@@ -53,7 +54,8 @@ public class AssortedSeaCreaturesNeoForge {
         event.addProvider(new ForgeBiomeTagProvider(packOutput, lookupProvider, Constants.MOD_ID, new SeaCreaturesBiomeTagProvider(packOutput, lookupProvider)));
         event.addProvider(new ForgeEntityTagProvider(packOutput, lookupProvider, Constants.MOD_ID, new SeaCreaturesEntityTagProvider(packOutput, lookupProvider)));
         event.addProvider(new SeaCreaturesSpawnHabitProvider(packOutput));
-        ForgeRegistryEntries.of(Constants.MOD_ID).recipes(SeaCreaturesRecipes::new).loot(SeaCreaturesEntityLoot::new, LootContextParamSets.ENTITY).addTo(event);
+        ForgeRegistryEntries.of(Constants.MOD_ID).recipes(SeaCreaturesRecipes::new).loot(SeaCreaturesEntityLoot::new, LootContextParamSets.ENTITY)
+                .loot(SeaCreaturesBrushLoot::new, LootContextParamSets.ENTITY_INTERACT).addTo(event);
     }
 
     /** Client datagen: models, the language file and the manual, written into common for both loaders. */

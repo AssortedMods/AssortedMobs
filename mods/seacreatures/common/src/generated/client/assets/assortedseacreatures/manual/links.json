@@ -37,6 +37,15 @@
       "page": "assortedmobs:sea_creatures/sea_otter"
     },
     {
+      "entities": [
+        "assortedseacreatures:manatee"
+      ],
+      "items": [
+        "assortedseacreatures:manatee_spawn_egg"
+      ],
+      "page": "assortedmobs:sea_creatures/manatee"
+    },
+    {
       "items": [
         "assortedseacreatures:sea_shell",
         "assortedseacreatures:shell_helmet",

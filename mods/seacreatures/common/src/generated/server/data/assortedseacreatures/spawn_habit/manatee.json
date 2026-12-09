@@ -1,0 +1,23 @@
+{
+  "biomes": "#assortedseacreatures:spawns_manatees",
+  "cap": {
+    "max": 4,
+    "range": 128
+  },
+  "chance": 0.2,
+  "entity": "assortedseacreatures:manatee",
+  "group": {
+    "max": 3,
+    "min": 1
+  },
+  "interval": 400,
+  "seed": 0.03,
+  "site": {
+    "type": "assortedlib:water",
+    "depth": {
+      "max": 2,
+      "min": 0
+    }
+  },
+  "tries": 6
+}

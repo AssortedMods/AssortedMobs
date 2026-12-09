@@ -14,6 +14,8 @@ public class SeaCreaturesTags {
     public static class Blocks {
         /** What a seal or a walrus will spawn on: ice and snow, and whatever other animals spawn on. */
         public static final TagKey<Block> SEALS_SPAWNABLE_ON = create("seals_spawnable_on");
+        /** What a manatee noses down to and grazes: seagrass. It takes nothing away. */
+        public static final TagKey<Block> MANATEE_GRAZES = create("manatee_grazes");
 
         private static TagKey<Block> create(String name) {
             return TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name));
@@ -23,6 +25,8 @@ public class SeaCreaturesTags {
     public static class Items {
         /** What seals and walruses follow and breed for. */
         public static final TagKey<Item> SEAL_FOOD = create("seal_food");
+        /** What a manatee follows and breeds for: seagrass. */
+        public static final TagKey<Item> MANATEE_FOOD = create("manatee_food");
         public static final TagKey<Item> REPAIRS_SHELL_ARMOR = create("repairs_shell_armor");
 
         private static TagKey<Item> create(String name) {
@@ -46,6 +50,9 @@ public class SeaCreaturesTags {
         public static final TagKey<Biome> SPAWNS_WALRUSES_RARELY = create("spawns_walruses_rarely");
         public static final TagKey<Biome> SPAWNS_NARWHALS = create("spawns_narwhals");
         public static final TagKey<Biome> SPAWNS_SEA_OTTERS = create("spawns_sea_otters");
+        public static final TagKey<Biome> SPAWNS_MANATEES = create("spawns_manatees");
+        /** Where a manatee is a dugong instead: the warm ocean. A biome only here gets no manatees unless it is in spawns_manatees too. */
+        public static final TagKey<Biome> DUGONG_WATERS = create("dugong_waters");
 
         private static TagKey<Biome> create(String name) {
             return TagKey.create(Registries.BIOME, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name));

@@ -25,8 +25,12 @@ public class SeaCreaturesLanguageProvider extends LibLanguageProvider {
         this.add("subtitles.assortedseacreatures.entity.seal.hurt", "Seal hurts");
         this.add("subtitles.assortedseacreatures.entity.walrus.ambient", "Walrus bellows");
         this.add("subtitles.assortedseacreatures.entity.walrus.hurt", "Walrus hurts");
+        this.add("subtitles.assortedseacreatures.entity.manatee.ambient", "Manatee squeaks");
+        this.add("subtitles.assortedseacreatures.entity.manatee.hurt", "Manatee hurts");
+        this.add("subtitles.assortedseacreatures.entity.manatee.breathe", "Manatee snorts");
 
         this.add("tag.item.assortedseacreatures.seal_food", "Seal Food");
+        this.add("tag.item.assortedseacreatures.manatee_food", "Manatee Food");
         this.add("tag.item.assortedseacreatures.repairs_shell_armor", "Repairs Shell Armor");
 
         this.addManual();
@@ -51,6 +55,10 @@ public class SeaCreaturesLanguageProvider extends LibLanguageProvider {
         this.add("manual.assortedmobs.chapter.sea_creatures.narwhal_sword", "A narwhal drops its horn, and two horns on a stick make a sword.");
         this.add("manual.assortedmobs.chapter.sea_creatures.sea_otter.title", "Sea Otter");
         this.add("manual.assortedmobs.chapter.sea_creatures.sea_otter", "Floats on its back in rivers and along milder coasts, dives to get about. Afloat it cracks open sea shells and leaves one behind every so often. I hear they like fish.");
+        this.add("manual.assortedmobs.chapter.sea_creatures.manatee.title", "Manatee and Dugong");
+        this.add("manual.assortedmobs.chapter.sea_creatures.manatee", "Grazes the seagrass of swamps and warm coasts, and comes up for air every few minutes. In the warm ocean it is a dugong, with a whale's tail. Both follow seagrass and breed for it.");
+        this.add("manual.assortedmobs.chapter.sea_creatures.manatee_algae.title", "Algae");
+        this.add("manual.assortedmobs.chapter.sea_creatures.manatee_algae", "A grown one picks up a coat of algae in time, a little and then a lot. A brush takes a coat off and leaves you a moss block for a heavy one or some seagrass for a light one. It grows back.");
         this.add("manual.assortedmobs.chapter.sea_creatures.shell_gear.title", "Shell Gear");
         this.add("manual.assortedmobs.chapter.sea_creatures.shell_gear", "Sea shells make a set of armor and a shovel.");
     }

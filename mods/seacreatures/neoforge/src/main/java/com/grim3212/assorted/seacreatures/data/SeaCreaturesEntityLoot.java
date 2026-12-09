@@ -76,5 +76,7 @@ public class SeaCreaturesEntityLoot extends EntityLootSubProvider {
         this.add(SeaCreaturesEntities.NARWHAL.get(), LootTable.lootTable()
                 .withPool(LootPool.lootPool().setRolls(ContextIntProviders.exactly(1)).add(LootItem.lootTableItem(SeaCreaturesItems.NARWHAL_HORN.get())))
                 .withPool(this.fishOf(this.fish(Items.COD, 3), this.fish(Items.SALMON, 1))));
+        // The sea cow eats no fish and has none in it; a cow's hide is what it leaves.
+        this.add(SeaCreaturesEntities.MANATEE.get(), this.upToTwo(Items.LEATHER));
     }
 }

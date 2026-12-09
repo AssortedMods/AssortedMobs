@@ -10,6 +10,7 @@ public class SeaCreaturesModelLayers {
     public static final ModelLayerLocation WALRUS = create("walrus");
     public static final ModelLayerLocation NARWHAL = create("narwhal");
     public static final ModelLayerLocation SEA_OTTER = create("sea_otter");
+    public static final ModelLayerLocation MANATEE = create("manatee");
 
     private static ModelLayerLocation create(String name) {
         return new ModelLayerLocation(Identifier.fromNamespaceAndPath(Constants.MOD_ID, name), "main");

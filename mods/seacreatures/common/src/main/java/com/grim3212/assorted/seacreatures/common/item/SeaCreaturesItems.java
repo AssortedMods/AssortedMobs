@@ -35,6 +35,7 @@ public class SeaCreaturesItems {
     public static final IRegistryObject<Item> WALRUS_SPAWN_EGG = spawnEgg("walrus_spawn_egg", SeaCreaturesEntities.WALRUS::get);
     public static final IRegistryObject<Item> NARWHAL_SPAWN_EGG = spawnEgg("narwhal_spawn_egg", SeaCreaturesEntities.NARWHAL::get);
     public static final IRegistryObject<Item> SEA_OTTER_SPAWN_EGG = spawnEgg("sea_otter_spawn_egg", SeaCreaturesEntities.SEA_OTTER::get);
+    public static final IRegistryObject<Item> MANATEE_SPAWN_EGG = spawnEgg("manatee_spawn_egg", SeaCreaturesEntities.MANATEE::get);
 
     private static IRegistryObject<Item> spawnEgg(String name, Supplier<? extends EntityType<?>> type) {
         // Entity types register before items, so the type exists by the time this runs.

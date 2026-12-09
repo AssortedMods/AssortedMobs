@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "assortedseacreatures:a_brush_takes_the_algae_off",
+  "structure": "assortedseacreatures:test_box",
+  "max_ticks": 200,
+  "setup_ticks": 0,
+  "required": true
+}

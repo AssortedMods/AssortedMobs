@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "assortedseacreatures:manatee_grazes_the_seagrass",
+  "structure": "assortedseacreatures:test_box",
+  "max_ticks": 600,
+  "setup_ticks": 0,
+  "required": true
+}

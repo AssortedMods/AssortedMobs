@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "assortedseacreatures:dugongs_are_the_warm_oceans_manatees",
+  "structure": "assortedseacreatures:test_box",
+  "max_ticks": 100,
+  "setup_ticks": 0,
+  "required": true
+}

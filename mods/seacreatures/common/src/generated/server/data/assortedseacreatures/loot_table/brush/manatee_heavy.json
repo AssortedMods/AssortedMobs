@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:entity_interact",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:moss_block"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "assortedseacreatures:brush/manatee_heavy"
+}

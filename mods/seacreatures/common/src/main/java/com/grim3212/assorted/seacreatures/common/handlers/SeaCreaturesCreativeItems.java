@@ -31,7 +31,7 @@ public class SeaCreaturesCreativeItems {
     }
 
     private static List<ItemStack> spawnEggs() {
-        return stacks(SeaCreaturesItems.SEAL_SPAWN_EGG, SeaCreaturesItems.WALRUS_SPAWN_EGG, SeaCreaturesItems.NARWHAL_SPAWN_EGG, SeaCreaturesItems.SEA_OTTER_SPAWN_EGG);
+        return stacks(SeaCreaturesItems.SEAL_SPAWN_EGG, SeaCreaturesItems.WALRUS_SPAWN_EGG, SeaCreaturesItems.NARWHAL_SPAWN_EGG, SeaCreaturesItems.SEA_OTTER_SPAWN_EGG, SeaCreaturesItems.MANATEE_SPAWN_EGG);
     }
 
     @SafeVarargs

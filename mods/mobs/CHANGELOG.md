@@ -4,6 +4,7 @@
 
 Updated to Minecraft 26.3, for NeoForge and Fabric.
 
+- Sea Creatures adds the manatee, and the dugong in the warm ocean
 - Requires Assorted Lib 5.0.0
 
 ## 2.0.0

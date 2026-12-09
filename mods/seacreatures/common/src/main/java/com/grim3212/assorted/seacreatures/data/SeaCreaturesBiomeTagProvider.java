@@ -23,6 +23,7 @@ public class SeaCreaturesBiomeTagProvider extends LibBiomeTagProvider {
     private static final TagKey<Biome> IS_AQUATIC_ICY = common("is_aquatic_icy");
     private static final TagKey<Biome> IS_RIVER = common("is_river");
     private static final TagKey<Biome> IS_SHALLOW_OCEAN = common("is_shallow_ocean");
+    private static final TagKey<Biome> IS_SWAMP = common("is_swamp");
 
     public SeaCreaturesBiomeTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookup) {
         super(output, lookup);
@@ -42,6 +43,10 @@ public class SeaCreaturesBiomeTagProvider extends LibBiomeTagProvider {
         // The otter keeps to the coast: every river, and the shallow oceans, which are the ones that have one. The frozen
         // ones are in both tags; the spawn rule turns those down by their temperature, see SeaOtter#isWarmEnough.
         tagger.apply(SeaCreaturesTags.Biomes.SPAWNS_SEA_OTTERS).addTag(IS_RIVER).addTag(IS_SHALLOW_OCEAN);
+        // The manatee grazes where the seagrass grows: both swamps, which #c:is_swamp has, and the two warm shallow seas,
+        // again by name. In the warm ocean it is a dugong; a mod with a warm sea of its own adds it to both tags.
+        tagger.apply(SeaCreaturesTags.Biomes.SPAWNS_MANATEES).addTag(IS_SWAMP).add(Biomes.LUKEWARM_OCEAN).add(Biomes.WARM_OCEAN);
+        tagger.apply(SeaCreaturesTags.Biomes.DUGONG_WATERS).add(Biomes.WARM_OCEAN);
     }
 
     private static TagKey<Biome> common(String name) {

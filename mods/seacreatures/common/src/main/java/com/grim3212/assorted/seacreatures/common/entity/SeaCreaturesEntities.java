@@ -21,6 +21,8 @@ public class SeaCreaturesEntities {
     public static final IRegistryObject<EntityType<Walrus>> WALRUS = register("walrus", EntityType.Builder.of(Walrus::new, MobCategory.MISC).sized(0.98F, 1.1F).eyeHeight(0.9F).clientTrackingRange(10));
     public static final IRegistryObject<EntityType<Narwhal>> NARWHAL = register("narwhal", EntityType.Builder.of(Narwhal::new, MobCategory.MISC).sized(1.3F, 0.85F).eyeHeight(0.45F).clientTrackingRange(10));
     public static final IRegistryObject<EntityType<SeaOtter>> SEA_OTTER = register("sea_otter", EntityType.Builder.of(SeaOtter::new, MobCategory.MISC).sized(0.6F, 0.45F).eyeHeight(0.3F).clientTrackingRange(8));
+    // Under a block across for the same reason as the walrus: at two across it could not thread the channels of a mangrove swamp.
+    public static final IRegistryObject<EntityType<Manatee>> MANATEE = register("manatee", EntityType.Builder.of(Manatee::new, MobCategory.MISC).sized(0.95F, 0.8F).eyeHeight(0.5F).clientTrackingRange(10));
 
     private static <T extends Entity> IRegistryObject<EntityType<T>> register(final String name, final EntityType.Builder<T> builder) {
         final ResourceKey<EntityType<?>> key = ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath(Constants.MOD_ID, name));

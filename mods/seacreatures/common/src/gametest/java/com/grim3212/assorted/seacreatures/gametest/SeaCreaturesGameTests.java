@@ -23,6 +23,7 @@ public final class SeaCreaturesGameTests {
         SpawnTests.register(out);
         AmphibiousTests.register(out);
         SeaCreatureTests.register(out);
+        ManateeTests.register(out);
         SpawnerTests.register(out);
         FamilyTests.register(out);
         CommonTests.register(out, Constants.MOD_ID);

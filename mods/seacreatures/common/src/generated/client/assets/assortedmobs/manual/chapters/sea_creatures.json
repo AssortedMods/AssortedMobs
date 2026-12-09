@@ -49,6 +49,21 @@
       "width": 152
     },
     {
+      "type": "assortedlib:image",
+      "height": 86,
+      "id": "manatee",
+      "image": "assortedseacreatures:textures/gui/manual/manatee.png",
+      "text": "manual.assortedmobs.chapter.sea_creatures.manatee",
+      "title": "manual.assortedmobs.chapter.sea_creatures.manatee.title",
+      "width": 152
+    },
+    {
+      "type": "assortedlib:text",
+      "id": "manatee_algae",
+      "text": "manual.assortedmobs.chapter.sea_creatures.manatee_algae",
+      "title": "manual.assortedmobs.chapter.sea_creatures.manatee_algae.title"
+    },
+    {
       "type": "assortedlib:recipe",
       "id": "shell_gear",
       "recipes": [

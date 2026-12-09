@@ -41,5 +41,8 @@ public class SeaCreaturesSpawnHabitProvider extends LibSpawnHabitProvider {
         // Under the ice of the frozen seas as much as in open water; its rule wants water over it, so never at the very top.
         out.accept("narwhal", SpawnHabitBuilder.of(SeaCreaturesEntities.NARWHAL).every(EVERY).tries(TRIES).chance(0.15D).seed(0.02D)
                 .inWater(1, 6, true).inBiomes(SeaCreaturesTags.Biomes.SPAWNS_NARWHALS).group(1, 2).cap(NEARBY, 3).build());
+        // Just under the surface, where the seagrass is and a swamp has any depth at all; a dugong in the warm ocean is the same habit.
+        out.accept("manatee", SpawnHabitBuilder.of(SeaCreaturesEntities.MANATEE).every(EVERY).tries(TRIES).chance(0.2D).seed(0.03D)
+                .inWater(0, 2, false).inBiomes(SeaCreaturesTags.Biomes.SPAWNS_MANATEES).group(1, 3).cap(LARGE_NEARBY, 4).build());
     }
 }

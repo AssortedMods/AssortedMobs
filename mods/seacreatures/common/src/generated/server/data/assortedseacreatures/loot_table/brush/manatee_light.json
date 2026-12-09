@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:entity_interact",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:seagrass"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "assortedseacreatures:brush/manatee_light"
+}

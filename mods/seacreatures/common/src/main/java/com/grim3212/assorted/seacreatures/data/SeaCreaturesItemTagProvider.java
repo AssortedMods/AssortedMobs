@@ -27,6 +27,7 @@ public class SeaCreaturesItemTagProvider extends LibItemTagProvider {
     @Override
     public void addCommonTags(Function<TagKey<Item>, TagAppender<Item>> appender, BiConsumer<TagKey<Block>, TagKey<Item>> copier) {
         appender.apply(SeaCreaturesTags.Items.SEAL_FOOD).addTag(ItemTags.FISHES);
+        appender.apply(SeaCreaturesTags.Items.MANATEE_FOOD).add(key(Items.SEAGRASS));
         appender.apply(SeaCreaturesTags.Items.REPAIRS_SHELL_ARMOR).add(key(SeaCreaturesItems.SEA_SHELL.get()));
         appender.apply(ItemTags.SWORDS).add(key(SeaCreaturesItems.NARWHAL_SWORD.get()));
         appender.apply(ItemTags.SHOVELS).add(key(SeaCreaturesItems.SHELL_SHOVEL.get()));

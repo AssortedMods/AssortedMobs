@@ -24,5 +24,24 @@
 			"assortedseacreatures:entity/walrus/hurt1",
 			"assortedseacreatures:entity/walrus/hurt2"
 		]
+	},
+	"entity.manatee.ambient": {
+		"subtitle": "subtitles.assortedseacreatures.entity.manatee.ambient",
+		"sounds": [
+			"assortedseacreatures:entity/manatee/ambient1",
+			"assortedseacreatures:entity/manatee/ambient2"
+		]
+	},
+	"entity.manatee.hurt": {
+		"subtitle": "subtitles.assortedseacreatures.entity.manatee.hurt",
+		"sounds": [
+			"assortedseacreatures:entity/manatee/hurt"
+		]
+	},
+	"entity.manatee.breathe": {
+		"subtitle": "subtitles.assortedseacreatures.entity.manatee.breathe",
+		"sounds": [
+			"assortedseacreatures:entity/manatee/breathe"
+		]
 	}
 }

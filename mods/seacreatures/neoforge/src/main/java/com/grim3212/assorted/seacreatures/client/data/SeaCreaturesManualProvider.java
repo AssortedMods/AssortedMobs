@@ -34,6 +34,9 @@ public class SeaCreaturesManualProvider extends LibManualProvider {
                 .opens(SeaCreaturesItems.NARWHAL_HORN.get(), SeaCreaturesItems.NARWHAL_SWORD.get());
         seaCreatures.image("sea_otter", picture("sea_otter"), PICTURE_WIDTH, PICTURE_HEIGHT)
                 .opens(SeaCreaturesEntities.SEA_OTTER.get()).opens(SeaCreaturesItems.SEA_OTTER_SPAWN_EGG.get());
+        seaCreatures.image("manatee", picture("manatee"), PICTURE_WIDTH, PICTURE_HEIGHT)
+                .opens(SeaCreaturesEntities.MANATEE.get()).opens(SeaCreaturesItems.MANATEE_SPAWN_EGG.get());
+        seaCreatures.text("manatee_algae");
         seaCreatures.recipes("shell_gear", SeaCreaturesItems.SHELL_HELMET.get(), SeaCreaturesItems.SHELL_CHESTPLATE.get(), SeaCreaturesItems.SHELL_LEGGINGS.get(), SeaCreaturesItems.SHELL_BOOTS.get(), SeaCreaturesItems.SHELL_SHOVEL.get())
                 .opens(SeaCreaturesItems.SEA_SHELL.get(), SeaCreaturesItems.SHELL_HELMET.get(), SeaCreaturesItems.SHELL_CHESTPLATE.get(), SeaCreaturesItems.SHELL_LEGGINGS.get(),
                         SeaCreaturesItems.SHELL_BOOTS.get(), SeaCreaturesItems.SHELL_SHOVEL.get());
